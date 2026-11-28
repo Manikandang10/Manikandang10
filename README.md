@@ -28,7 +28,7 @@
 
 | Role | Organization | Experience |
 | ---- | ------------ | ---------- |
-| Associate Software Engineer | Current Organization | 2+ Years |
+| Associate Software Engineer | NCS SoftSolutions | 2+ Years |
 
 ### 🏗️ Projects & Experience
 
